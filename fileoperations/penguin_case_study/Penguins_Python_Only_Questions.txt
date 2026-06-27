@@ -1,0 +1,55 @@
+PENGUINS DATASET ANALYSIS QUESTIONS (PYTHON ONLY)
+
+Beginner Level
+1. Count the total number of records in the dataset.
+2. Display the first 5 records.
+3. Count the number of penguins in each species.
+4. Count the number of penguins on each island.
+5. Count the number of male and female penguins.
+6. Find the total body mass of all penguins.
+7. Calculate the average body mass of all penguins.
+8. Find the maximum body mass.
+9. Find the minimum body mass.
+10. Find the average flipper length.
+
+Intermediate Level
+11. Find the species with the highest number of penguins.
+12. Find the island with the highest number of penguins.
+13. Calculate the average body mass for each species.
+14. Calculate the average flipper length for each species.
+15. Calculate the average bill length for each species.
+16. Count how many penguins have body mass greater than 5000g.
+17. List all penguins whose body mass is greater than 5000g.
+18. Find the heaviest penguin and display its details.
+19. Find the lightest penguin and display its details.
+20. Calculate the percentage distribution of each species.
+
+Advanced Level
+21. Find the average body mass of male penguins.
+22. Find the average body mass of female penguins.
+23. Determine whether males are heavier than females.
+24. Find the longest flipper length in the dataset.
+25. Find the shortest flipper length in the dataset.
+26. Calculate the average bill depth for each species.
+27. Find all penguins belonging to a specific island.
+28. Sort penguins by body mass in descending order.
+29. Display the top 10 heaviest penguins.
+30. Create a summary report showing:
+    - Total penguins
+    - Species counts
+    - Island counts
+    - Average body mass
+    - Maximum body mass
+    - Minimum body mass
+
+Challenge Questions
+31. Find the species with the highest average body mass.
+32. Find the species with the longest average bill length.
+33. Find the island with the highest average body mass.
+34. Calculate the male-to-female ratio.
+35. Find duplicate records if any.
+36. Count missing values in each column.
+37. Replace missing values manually using Python.
+38. Generate a complete dataset summary using functions.
+39. Create separate functions for each analysis task.
+40. Build a menu-driven Penguins Dataset Analysis Program.

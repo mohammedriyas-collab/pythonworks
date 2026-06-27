@@ -1,0 +1,47 @@
+21.
+Write a Python program to find all Armstrong numbers within a given interval.
+22.
+Write a Python program to find the sum of natural numbers up to n.
+23.
+24.
+Write a Python program to find the LCM (Least Common Multiple) of two numbers.
+Write a Python program to find the HCF (Highest Common Factor) of two numbers.
+25.
+26.
+Write a Python program to convert a decimal number into binary.
+Write a Python program to convert a decimal number into octal.
+27.
+28.
+Write a Python program to convert a decimal number into hexadecimal.
+Write a Python program to find the ASCII value of a character.
+29.
+30.
+Write a Python program to create a simple calculator that performs addition, subtraction,
+multiplication, and division.
+Write a Python program to display the Fibonacci sequence using recursion.
+31.
+32.
+Write a Python program to find the factorial of a number using recursion.
+Write a Python program to calculate Body Mass Index (BMI).
+33.
+34.
+Write a Python program to find the natural logarithm of a number.
+Write a Python program to find the cube sum of the first n natural numbers.
+35.
+36.
+Write a Python program to find the sum of elements in an array/list.
+Write a Python program to find the largest element in an array/list.
+37.
+38.
+Write a Python program to rotate an array by a given number of positions.
+Write a Python program to split an array and add the first part to the end.
+39.
+40.
+Write a Python program to check whether a given array is monotonic.
+Write a Python program to add two matrices.
+41.
+42.
+Write a Python program to multiply two matrices.
+Write a Python program to transpose a matrix.
+43.
+Write a Python program to sort words in alphabetical order

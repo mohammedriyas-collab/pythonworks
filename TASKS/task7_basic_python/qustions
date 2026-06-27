@@ -1,0 +1,126 @@
+1. ATM Withdrawal System
+   - Enter account balance and withdrawal amount.
+   - Check if sufficient balance is available.
+   - Display updated balance or insufficient balance message.
+
+2. Student Result System
+   - Enter marks for 5 subjects.
+   - Calculate total and average.
+   - Display grade based on average.
+
+3. Online Shopping Discount
+   - Enter purchase amount.
+   - Apply discount based on purchase value.
+   - Display final amount.
+
+4. Password Validation
+   - Ask the user to enter a password.
+   - Keep asking until the password meets the required conditions.
+
+5. Bus Ticket Fare Calculator
+   - Enter passenger age.
+   - Calculate fare based on age category.
+
+6. Employee Attendance Tracker
+   - Enter attendance status for 30 days.
+   - Count total present and absent days.
+
+7. Movie Ticket Eligibility
+   - Enter age of the customer.
+   - Check eligibility for an A-rated movie.
+
+8. Restaurant Bill Generator
+   - Allow users to order multiple items.
+   - Calculate and display the total bill.
+
+9. Electricity Bill Calculator
+   - Enter electricity units consumed.
+   - Calculate bill based on slab rates.
+
+10. Bank Loan Eligibility Checker
+    - Enter age and monthly salary.
+    - Check whether the customer is eligible for a loan.
+
+11. Voting Eligibility System
+    - Check eligibility for multiple users using a loop.
+    - Display whether each user can vote.
+
+12. Attendance Percentage Calculator
+    - Enter total classes and attended classes.
+    - Calculate percentage and exam eligibility.
+
+13. Exam Pass Counter
+    - Enter marks for 20 students.
+    - Count pass and fail students.
+
+14. Mobile Recharge System
+    - Display recharge plans.
+    - Accept user selection and show recharge details.
+
+15. Hospital Token Generator
+    - Generate tokens continuously.
+    - Stop when the user enters 'exit'.
+
+16. Library Fine Calculator
+    - Enter delayed return days.
+    - Calculate fine amount.
+
+17. E-Commerce Cart System
+    - Add products until the user stops.
+    - Calculate final bill amount.
+
+18. Login System
+    - Allow only 3 login attempts.
+    - Lock account after three failed attempts.
+
+19. Fuel Station Billing
+    - Enter fuel type and quantity.
+    - Calculate total amount.
+
+20. Train Ticket Reservation
+    - Check seat availability before booking.
+    - Update available seats after booking.
+
+21. Cinema Seat Booking System
+    - Display available seats.
+    - Prevent duplicate seat bookings.
+
+22. Parking Fee Calculator
+    - Enter parking duration.
+    - Calculate parking fee.
+
+23. Salary Processing System
+    - Enter employee salary details.
+    - Calculate bonus and deductions.
+
+24. Inventory Management System
+    - Track product stock.
+    - Display low-stock warning when quantity is below 10.
+
+25. Quiz Application
+    - Ask multiple questions.
+    - Calculate and display final score.
+
+26. Food Delivery Ordering System
+    - Display menu items.
+    - Allow multiple orders and generate bill.
+
+27. Bank Transaction System
+    - Deposit money.
+    - Withdraw money.
+    - Check balance using a menu-driven loop.
+
+28. Student Registration System
+    - Register students until the user stops.
+    - Display total registered students.
+
+29. Flight Check-In System
+    - Verify ticket number.
+    - Check baggage weight limits.
+
+30. Employee Performance Review
+    - Enter employee ratings.
+    - Categorize as Excellent, Good, Average, or Poor.
+
+18:13
+

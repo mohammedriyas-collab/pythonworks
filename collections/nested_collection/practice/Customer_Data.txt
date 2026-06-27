@@ -1,0 +1,71 @@
+
+ONLINE SHOPPING CUSTOMERS DATASET
+
+customers = [
+    {"customer_id": 101, "name": "Arjun", "gender": "Male", "age": 22, "city": "Kochi", "orders": 5, "total_spent": 12000},
+    {"customer_id": 102, "name": "Meera", "gender": "Female", "age": 28, "city": "Thrissur", "orders": 12, "total_spent": 45000},
+    {"customer_id": 103, "name": "Rahul", "gender": "Male", "age": 35, "city": "Kozhikode", "orders": 8, "total_spent": 22000},
+    {"customer_id": 104, "name": "Anjali", "gender": "Female", "age": 19, "city": "Kochi", "orders": 3, "total_spent": 5000},
+    {"customer_id": 105, "name": "Vivek", "gender": "Male", "age": 42, "city": "Palakkad", "orders": 15, "total_spent": 78000},
+    {"customer_id": 106, "name": "Sneha", "gender": "Female", "age": 31, "city": "Thrissur", "orders": 10, "total_spent": 32000},
+    {"customer_id": 107, "name": "Akhil", "gender": "Male", "age": 24, "city": "Kottayam", "orders": 6, "total_spent": 15000},
+    {"customer_id": 108, "name": "Priya", "gender": "Female", "age": 38, "city": "Kochi", "orders": 18, "total_spent": 95000},
+    {"customer_id": 109, "name": "Nithin", "gender": "Male", "age": 29, "city": "Kannur", "orders": 4, "total_spent": 8000},
+    {"customer_id": 110, "name": "Lakshmi", "gender": "Female", "age": 26, "city": "Thrissur", "orders": 7, "total_spent": 21000}
+]
+
+ANALYSIS QUESTIONS
+
+Beginner Level
+
+1. Find the total number of customers in the dataset.
+
+2. Display the names of all male customers.
+
+3. Display the names of all female customers.
+
+4. Display all customers whose city is Kochi.
+
+5. Display the names and ages of customers whose age is greater than 30.
+
+Intermediate Level
+
+6. Calculate the total amount spent by all customers.
+
+7. Find the customer who spent the highest amount.
+
+8. Calculate the average age of all customers.
+
+9. Display the names of customers who placed more than 10 orders.
+
+10. Find how many customers belong to each city.
+
+Bonus Mini Data Analysis Project
+
+1. Find the average spending of male customers.
+
+2. Find the average spending of female customers.
+
+3. Find the city generating the highest revenue.
+
+4. Classify customers into:
+   Bronze (<10000)
+   Silver (10000-29999)
+   Gold (30000-59999)
+   Platinum (60000+)
+
+5. Find the percentage of customers in each segment.
+
+6. Find the youngest and oldest customer.
+
+7. Find the top 3 customers by spending.
+
+8. Count customers in each age group:
+   Teen (<20)
+   Young Adult (20-35)
+   Adult (36-50)
+   Senior (>50)
+
+9. Find customers whose spending is above average.
+
+10. Generate a customer summary report.

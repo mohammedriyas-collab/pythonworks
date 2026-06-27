@@ -1,0 +1,60 @@
+TASK 06 || COMPREHENSION || 29-05-2026  
+
+PYTHON COMPREHENSION TASK QUESTIONS
+
+1. List Comprehension – Squares
+Create a list of squares from 1 to 10 using list comprehension.
+
+Expected Output:
+[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+
+
+2. Even Numbers
+Using list comprehension, create a list of even numbers from 1 to 20.
+
+
+3. Odd Numbers
+Create a list of odd numbers between 1 and 30 using list comprehension.
+
+
+4. String Uppercase
+Convert all names in the list into uppercase using list comprehension.
+
+names = ["anu", "rahul", "sneha", "amal"]
+
+
+5. Length of Words
+Find the length of each word using list comprehension.
+
+words = ["python", "java", "html", "css"]
+
+
+6. Filter Positive Numbers
+Using list comprehension, create a list containing only positive numbers.
+
+nums = [-10, 5, -3, 8, 0, 12]
+
+
+7. First Letter Extraction
+Extract the first letter of each word using list comprehension.
+
+words = ["apple", "banana", "mango", "orange"]
+
+
+8. Multiplication Table
+Create a multiplication table of 5 using list comprehension.
+
+Expected Output:
+[5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+
+
+9. Replace Negative Numbers
+Replace negative numbers with 0 using list comprehension.
+
+nums = [5, -2, 7, -8, 10, -1]
+
+
+10. Vowel Filter
+Using list comprehension, extract only vowels from a string.
+
+text = "luminar technolab"

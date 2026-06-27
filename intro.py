@@ -1,0 +1,1 @@
+print("hai all iam riyas,from luminar")

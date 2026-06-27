@@ -1,0 +1,57 @@
+""""
+functions in python 
+
+print()
+input()
+
+round()
+range()
+
+sum()
+max()
+min()
+sorted()
+all()
+
+
+input and outputfunction()
+==========================
+
+>input()
+>print()
+
+type convertion function 
+=========================
+>int()
+>float()
+>str()
+>list()
+>tuple()
+>set()
+>dict()
+
+
+Mathematical function
+=====================
+
+sum()
+min()
+max()
+pow()
+abs()
+round()
+
+sequence 
+============
+
+len()
+enumerate()
+range()
+sorted()
+
+logical function 
+==================
+
+any()             :-  any one of the elemnte from a sequence is true it will return
+
+all()              :-  all true from a sequence it will be return

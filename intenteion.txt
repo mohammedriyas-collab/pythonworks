@@ -1,0 +1,33 @@
+radhakrishna:
+    tea
+    coffe
+    dosa
+    idly
+pathans:
+    coffe
+    coldcoffe
+    gheerost
+akshaya:
+    biriyani
+    friedrace
+    shake
+
+
+
+
+* decisionmaking statments
+    ======================
+if
+else
+elif
+match
+case
+
+* looping statment
+==================
+for
+while
+
+*function
+==========
+

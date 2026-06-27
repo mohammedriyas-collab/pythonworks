@@ -1,0 +1,25 @@
+
+"""
+ashirt cost rs 1400 .a discount of rs 200 is applied find final price
+"""
+shirt_cost=1400
+
+discout_ammount=200
+
+final=shirt_cost-discout_ammount
+print("last_price_at: RS",final)
+
+"""
+purchased a chain rs 140000 add gst of 3% find tatal cost
+percentage_value=(percentage/100)*amount
+
+"""
+amount =140000
+
+gst = (3/100)*amount
+
+bill=amount + gst
+print("total bill",bill)
+
+
+

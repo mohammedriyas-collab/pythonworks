@@ -1,0 +1,40 @@
+1.
+2.
+Write a Python program to print "Hello Python".
+Write a Python program to perform addition of two numbers entered by the user.
+3.
+4.
+Write a Python program to perform division of two numbers and handle division by zero.
+Write a Python program to find the area of a triangle using base and height.
+5.
+6.
+Write a Python program to swap two variables using a temporary variable.
+Write a Python program to generate a random number between 1 and 100.
+7.
+8.
+Write a Python program to convert kilometers into miles.
+Write a Python program to convert Celsius temperature into Fahrenheit.
+9.
+10.
+Write a Python program to display a calendar for a given month and year.
+Write a Python program to solve a quadratic equation.
+11.
+12.
+Write a Python program to swap two variables without using a temporary variable.
+Write a Python program to check whether a number is positive, negative, or zero.
+13.
+14.
+Write a Python program to check whether a number is odd or even.
+Write a Python program to check whether a given year is a leap year.
+15.
+16.
+Write a Python program to check whether a number is a prime number.
+Write a Python program to print all prime numbers between 1 and 10.
+17.
+18.
+Write a Python program to find the factorial of a number.
+Write a Python program to display the multiplication table of a given number.
+19.
+20.
+Write a Python program to print the Fibonacci sequence up to n terms.
+Write a Python program to check whether a number is an Armstrong number
