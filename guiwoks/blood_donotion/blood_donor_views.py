@@ -97,7 +97,7 @@ class BloodDonor:
                  
                  query ="delete from donor where id =%s"
 
-                 self.cursor.execute(query,value)
+                 self.cursor.execute(query,(id))
                  self.connection.commit()
                  print("record deleted.....")
 
@@ -135,7 +135,7 @@ class BloodDonor:
 
                 value = [v for v in kwargs.values()]
 
-                self.append(id)
+                value.append(id)
 
                 self.cursor.execute(query,value)
 
