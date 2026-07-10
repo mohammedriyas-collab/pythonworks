@@ -1,0 +1,23 @@
+Assessment: Movie Ticket Booking Management CRUD Application
+
+Objective
+
+Develop a Python Console Application to manage a Movie Ticket Booking
+Management System using Object-Oriented Programming (OOP) and MySQL.
+
+After completing the Python Console Application, develop a Streamlit
+User Interface that allows users to Create and View movie ticket
+bookings.
+
+Database: movie_booking_db Table: movie_booking
+
+Columns: - id (INT, Primary Key, Auto Increment) - movie_name
+(VARCHAR(100)) - screen_no (INT) - show_time (TIME) - seat_type
+(VARCHAR(30)) - ticket_price (DECIMAL(10,2)) - booking_date (DATE)
+
+Create a class named MovieBookingManager.
+
+Implement Connect, Add, View All, View by ID, Update, Delete and Exit.
+
+Streamlit: 1. Create Movie Booking form. 2. View All Bookings in a
+table. Reuse the same Python class for database operations.

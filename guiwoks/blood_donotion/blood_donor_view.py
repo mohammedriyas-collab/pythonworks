@@ -64,11 +64,11 @@ class BloodDonor:
 
             records = self.cursor.fetchall()
 
-            print(records)
+            return records
 
         except Exception as e:
 
-            print(e)
+            return(e)
         
 
     def retrieve(self,id=None):

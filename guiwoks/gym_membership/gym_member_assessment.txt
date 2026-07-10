@@ -1,0 +1,55 @@
+Assessment: Gym Member Management CRUD Application
+
+Objective
+
+Develop a Python Console Application to manage a Gym Member Management
+System using Object-Oriented Programming (OOP) and MySQL.
+
+Database Details
+
+Database: gym_db Table: member
+
+Columns: - id (INT, Primary Key, Auto Increment) - name (VARCHAR(100)) -
+phone (VARCHAR(15)) - plan (VARCHAR(50)) - fee (DECIMAL(10,2)) -
+joined_on (DATE)
+
+Requirements
+
+Create a class named GymMemberManager.
+
+1.  Connect to Database
+
+-   Establish a connection to the MySQL database.
+
+2.  Add Record
+
+-   Accept all field values.
+-   Insert the record.
+-   Display: Record Added Successfully.
+
+3.  View All Records
+
+-   Retrieve and display all records.
+
+4.  View Record by ID
+
+-   Accept an ID.
+-   Display the record if found.
+-   Otherwise display: Record Not Found.
+
+5.  Update Record
+
+-   Accept an ID.
+-   Update all editable fields.
+-   Display: Record Updated Successfully.
+
+6.  Delete Record
+
+-   Accept an ID.
+-   Delete the record.
+-   Display: Record Deleted Successfully.
+-   If not found, display: Record Not Found.
+
+7.  Exit
+
+-   Close the database connection and terminate the application.
